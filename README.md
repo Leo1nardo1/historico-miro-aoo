@@ -45,7 +45,7 @@ A modelagem da persistência apresenta a estrutura relacional dos dados, seus re
 ## Fases do projeto
 Essa seção apresenta como foi interpretado e estabelecido as etapas de desenvolvimento do projeto.
 
-- [Fases do projeto](fases-do-projeto/)
+- [Fases do projeto](fases-do-projeto.md)
 
 ## Equipe de Desenvolvimento
 - Anthony Lima Santiago de Almeida
