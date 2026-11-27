@@ -1,0 +1,5 @@
+Link para diagramas + mesa de trabalho (View Only):
+https://miro.com/app/board/uXjVHvCa4uo=/?share_link_id=324508145436
+
+Team invite link:
+https://miro.com/welcomeonboard/dHQ4VlpISWRwYTRXcmhSUXFpWmlWU25ISGw4WFFCaXY4Q2dNcjlEQzJkSXVMd1dHRHRkY0tVU2dwOHRnZWE0YXl5b2FNWnc4NWF3UnVrczlVOE9YOURCdDN6K1IrOS81N1k4cmZiYmpEa3MrQ0ZtMGJWaTh4L016cTdBVEg1VzhhWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=307817357755
