@@ -58,3 +58,6 @@ Essa seção apresenta como foi interpretado e estabelecido as etapas de desenvo
 - Unidade Curricular: Modelagem Orientada a Objetos
 - Professor: MSc. Celso Barreto
 - Avaliação: AV3
+
+## Link do pitch
+https://youtu.be/6olwfzvcCuk
